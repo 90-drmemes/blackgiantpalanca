@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Black Giant Palanca ($BLACKGIA)</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #0b0d12; color: #ffffff; line-height: 1.6; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; }
+        .container { max-width: 680px; width: 100%; background: #151922; border: 1px solid #2a3142; border-radius: 16px; padding: 32px 24px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.6); margin-top: 20px; }
+        .badge { display: inline-block; background: rgba(245, 184, 46, 0.15); color: #f5b82e; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; letter-spacing: 1px; margin-bottom: 16px; border: 1px solid rgba(245, 184, 46, 0.3); }
+        h1 { font-size: 2.2rem; margin-bottom: 8px; color: #ffffff; }
+        .ticker { color: #f5b82e; font-size: 1.25rem; font-weight: bold; margin-bottom: 20px; }
+        p.description { color: #b0b8c9; font-size: 1rem; margin-bottom: 28px; }
+        .contract-box { background: #0b0d12; border: 1px solid #2a3142; border-radius: 12px; padding: 16px; margin-bottom: 28px; }
+        .contract-label { font-size: 0.8rem; color: #8892a6; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 8px; }
+        .contract-address { font-family: monospace; font-size: 0.85rem; color: #e2e8f0; word-break: break-all; margin-bottom: 12px; }
+        .btn { display: inline-block; background: #f5b82e; color: #0b0d12; font-weight: bold; padding: 12px 24px; border-radius: 8px; text-decoration: none; border: none; cursor: pointer; font-size: 0.95rem; transition: 0.2s; margin: 6px; }
+        .btn:hover { background: #ffca4b; transform: translateY(-2px); }
+        .btn-outline { background: transparent; color: #ffffff; border: 1px solid #3b445b; }
+        .btn-outline:hover { background: #1f2533; border-color: #f5b82e; }
+        .info-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 28px; text-align: left; }
+        .info-card { background: #0b0d12; padding: 14px; border-radius: 10px; border: 1px solid #222836; }
+        .info-card span { display: block; font-size: 0.75rem; color: #8892a6; }
+        .info-card strong { font-size: 0.95rem; color: #ffffff; }
+        footer { margin-top: 30px; font-size: 0.8rem; color: #64748b; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="badge">ROBINHOOD CHAIN</div>
+        <h1>Black Giant Palanca</h1>
+        <div class="ticker">$BLACKGIA</div>
+        
+        <p class="description">
+            Inspired by the rarity, strength, and majesty of Angola's Giant Sable Antelope, <strong>$BLACKGIA</strong> is a community-driven digital asset built for transparency, resilience, and ecosystem growth on the Robinhood Chain.
+        </p>
+
+        <div class="info-grid">
+            <div class="info-card">
+                <span>Token Name</span>
+                <strong>Black Giant Palanca</strong>
+            </div>
+            <div class="info-card">
+                <span>Symbol / Ticker</span>
+                <strong>$BLACKGIA</strong>
+            </div>
+            <div class="info-card">
+                <span>Network</span>
+                <strong>Robinhood Chain</strong>
+            </div>
+            <div class="info-card">
+                <span>Total Supply</span>
+                <strong>100,000,000</strong>
+            </div>
+        </div>
+
+        <div class="contract-box">
+            <div class="contract-label">Official Contract Address</div>
+            <div class="contract-address" id="contract">0x4f1D45473838FaF0BB38a57424F6D45Ec9792524</div>
+            <button class="btn" onclick="copyContract()">Copy Contract</button>
+        </div>
+
+        <div>
+            <a href="https://t.me" target="_blank" class="btn btn-outline">Telegram</a>
+            <a href="https://x.com" target="_blank" class="btn btn-outline">X (Twitter)</a>
+        </div>
+    </div>
+
+    <footer>
+        © 2026 Black Giant Palanca ($BLACKGIA). All rights reserved.
+    </footer>
+
+    <script>
+        function copyContract() {
+            const contractText = document.getElementById('contract').innerText;
+            navigator.clipboard.writeText(contractText).then(() => {
+                alert('Contract address copied!');
+            });
+        }
+    </script>
+
+</body>
+</html>
