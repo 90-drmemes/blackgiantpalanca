@@ -7,9 +7,10 @@
     <style>
         * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
         body { background-color: #0b0d12; color: #ffffff; line-height: 1.6; display: flex; flex-direction: column; align-items: center; min-height: 100vh; padding: 20px; }
-        .container { max-width: 680px; width: 100%; background: #151922; border: 1px solid #2a3142; border-radius: 16px; padding: 32px 24px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.6); margin-top: 20px; }
+        .container { max-width: 720px; width: 100%; background: #151922; border: 1px solid #2a3142; border-radius: 16px; padding: 32px 24px; text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,0.6); margin-top: 20px; }
         .badge { display: inline-block; background: rgba(245, 184, 46, 0.15); color: #f5b82e; padding: 6px 14px; border-radius: 20px; font-size: 0.85rem; font-weight: bold; letter-spacing: 1px; margin-bottom: 16px; border: 1px solid rgba(245, 184, 46, 0.3); }
         h1 { font-size: 2.2rem; margin-bottom: 8px; color: #ffffff; }
+        h2 { font-size: 1.4rem; color: #f5b82e; margin: 32px 0 16px; text-transform: uppercase; letter-spacing: 1px; }
         .ticker { color: #f5b82e; font-size: 1.25rem; font-weight: bold; margin-bottom: 20px; }
         p.description { color: #b0b8c9; font-size: 1rem; margin-bottom: 28px; }
         .contract-box { background: #0b0d12; border: 1px solid #2a3142; border-radius: 12px; padding: 16px; margin-bottom: 28px; }
@@ -23,6 +24,12 @@
         .info-card { background: #0b0d12; padding: 14px; border-radius: 10px; border: 1px solid #222836; }
         .info-card span { display: block; font-size: 0.75rem; color: #8892a6; }
         .info-card strong { font-size: 0.95rem; color: #ffffff; }
+        .roadmap { display: flex; flex-direction: column; gap: 14px; text-align: left; margin-bottom: 32px; }
+        .phase { background: #0b0d12; border-left: 4px solid #f5b82e; padding: 16px; border-radius: 0 10px 10px 0; border-top: 1px solid #222836; border-right: 1px solid #222836; border-bottom: 1px solid #222836; }
+        .phase-title { font-weight: bold; color: #f5b82e; font-size: 1rem; margin-bottom: 8px; display: flex; justify-content: space-between; align-items: center; }
+        .status-tag { font-size: 0.75rem; background: rgba(245, 184, 46, 0.15); padding: 2px 8px; border-radius: 12px; color: #f5b82e; }
+        .phase ul { list-style: none; padding-left: 0; color: #cbd5e1; font-size: 0.9rem; }
+        .phase ul li { margin-bottom: 6px; }
         footer { margin-top: 30px; font-size: 0.8rem; color: #64748b; }
     </style>
 </head>
@@ -34,7 +41,7 @@
         <div class="ticker">$BLACKGIA</div>
         
         <p class="description">
-            Inspired by the rarity, strength, and majesty of Angola's Giant Sable Antelope, <strong>$BLACKGIA</strong> is a community-driven digital asset built for transparency, resilience, and ecosystem growth on the Robinhood Chain.
+            Inspired by the rarity, strength, and majesty of Angola's Giant Sable Antelope, <strong>$BLACKGIA</strong> is a community-driven digital asset built for transparency, resilience, and steady ecosystem growth on the Robinhood Chain.
         </p>
 
         <div class="info-grid">
@@ -52,7 +59,7 @@
             </div>
             <div class="info-card">
                 <span>Total Supply</span>
-                <strong>100,000,000</strong>
+                <strong>100,000,000 (Partial Burn)</strong>
             </div>
         </div>
 
@@ -60,6 +67,46 @@
             <div class="contract-label">Official Contract Address</div>
             <div class="contract-address" id="contract">0x4f1D45473838FaF0BB38a57424F6D45Ec9792524</div>
             <button class="btn" onclick="copyContract()">Copy Contract</button>
+        </div>
+
+        <h2>Project Roadmap</h2>
+        <div class="roadmap">
+            <div class="phase">
+                <div class="phase-title">
+                    <span>Phase 1: Foundation & Launch</span>
+                    <span class="status-tag">Completed</span>
+                </div>
+                <ul>
+                    <li>✅ Smart contract deployment on Robinhood Chain (100M supply)</li>
+                    <li>✅ Initial DEX liquidity setup</li>
+                    <li>✅ Official website, Telegram & X community launch</li>
+                    <li>✅ CoinSniper listing & public verification</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <div class="phase-title">
+                    <span>Phase 2: Growth & Deflation</span>
+                    <span class="status-tag">In Progress</span>
+                </div>
+                <ul>
+                    <li>🔄 Organic community expansion & daily CoinSniper voting</li>
+                    <li>🔥 First transparent partial token burn event (with on-chain proof)</li>
+                    <li>📢 Community contests, memes & awareness campaigns</li>
+                </ul>
+            </div>
+
+            <div class="phase">
+                <div class="phase-title">
+                    <span>Phase 3: Ecosystem & Expansion</span>
+                    <span class="status-tag">Upcoming</span>
+                </div>
+                <ul>
+                    <li>🚀 Additional DEX liquidity strengthening</li>
+                    <li>📊 Applications to major crypto tracking platforms</li>
+                    <li>🤝 Strategic community partnerships & long-term holder milestones</li>
+                </ul>
+            </div>
         </div>
 
         <div>
